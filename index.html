@@ -4,6 +4,9 @@
      The page follows X0X's browser page, web/emu/index.html of charlesvestal/fm1-x0x (GPL-3.0), a Felucca fork. -->
 <html lang="en">
 <head>
+  <link rel="manifest" href="manifest.json">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Felucca</title>
@@ -565,5 +568,8 @@ async function switchOn() {
 document.getElementById("go").addEventListener("click", switchOn);
 document.addEventListener("visibilitychange", () => send({ type: "visible", on: !document.hidden }));
 </script>
+
+<button id="fsBtn" onclick="document.documentElement.requestFullscreen().catch(()=>{})" style="position:fixed;top:6px;right:6px;z-index:9999;background:#2a080c;color:#ff7074;border:1px solid #ff7074;border-radius:4px;padding:4px 8px;font-family:monospace;font-size:12px;cursor:pointer;">⛶ FULL</button>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('./sw.js');}</script>
 </body>
 </html>

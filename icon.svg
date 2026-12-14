@@ -1,0 +1,6 @@
+<svg xmlns="http://w3.org" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#080204"/>
+  <rect x="24" y="24" width="464" height="464" rx="76" fill="none" stroke="#ff7074" stroke-width="20"/>
+  <text x="256" y="285" font-family="monospace" font-weight="bold" font-size="130" fill="#ff7074" text-anchor="middle">ROCCO</text>
+  <text x="256" y="375" font-family="monospace" font-weight="bold" font-size="72" fill="#faecee" text-anchor="middle">OS</text>
+</svg>
